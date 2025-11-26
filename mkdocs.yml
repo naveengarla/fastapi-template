@@ -1,0 +1,31 @@
+site_name: FastAPI Enterprise Template
+site_description: Enterprise-grade FastAPI template with DDD, Async SQLAlchemy, and Celery.
+site_author: Your Name
+repo_url: https://github.com/yourusername/fastapi-enterprise-template
+repo_name: fastapi-enterprise-template
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: teal
+      accent: purple
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: teal
+      accent: purple
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.expand
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - Architecture: architecture.md
+  - API Reference: http://localhost:8000/docs
